@@ -1,4 +1,4 @@
-# **Postmortem pong 
+# Postmortem pong 
 
 ## Syfte/mål
 Arbetets mål var att skapa ett spel, specifikt min version av Pong. Jag ville göra spelet spelbart utan buggar. 
